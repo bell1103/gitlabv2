@@ -19,10 +19,10 @@ def find_top_5(filename):
         row["Gross"] = int(row["Gross"])
         row["Year"] = int(row["Release Date"][:4])
 
-    # Sort data and get top 5
+    # Sort data and get top 10
     gross_sort = lambda x : x["Gross"]
     rows.sort(key=gross_sort)
-    top_five = rows[:-6:-1]
+    top_five = rows[:-11:-1]
 
     # Print out results
     for i, row in enumerate(top_five):
