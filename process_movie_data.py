@@ -1,9 +1,9 @@
 #! /usr/bin/env python3
-# A script that imports movie data and finds the top-5 highest grossing movies
+# A script that imports movie data and finds the top-10 highest grossing movies
 import csv
 
 
-def find_top_5(filename):
+def find_top_10(filename):
     """Finds the top 10 highest grossing movies in a CSV dataset.
        Input: filename, a string - points to filename of dataset
        Output: None
