@@ -26,6 +26,8 @@ def find_top_N(filename, n = 10):
     rows.sort(key=gross_sort)
     top_five = rows[:(-n)-1:-1]
 
+
+
     # Print out results
     for i, row in enumerate(top_five):
         print("{ind}. {row[Title]} ({row[Year]}) - ${row[Gross]:,d}".format(
