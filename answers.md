@@ -47,6 +47,7 @@ What branches would change, and how?
 git checkout test
 git merge top_N
 ```
+I think this command will change the test branch. It will merge top_N branch into the test branch.
 
 6. What do you think would happen if you ran the following commands?
 What branches would change, and how?
@@ -54,6 +55,7 @@ What branches would change, and how?
 git checkout top_ten
 git merge test
 ```
+I think this command will change the top_ten branch. It will merge test branch into the top_ten branch.
 
 7. What do you think would happen if you ran the following commands?
 What branches would change, and how?
@@ -62,3 +64,6 @@ git checkout test
 git rebase top_ten
 git rebase top_N
 ```
+
+I think this command will move the commits from test to be on top of the top_ten and top_N branch respectively. 
+
