@@ -3,7 +3,8 @@
 import csv
 
 
-def find_top_N(filename, n = 5):
+
+def find_top_N(filename, n = 10):
     """Finds the top N highest grossing movies in a CSV dataset.
        Input: filename, a string - points to filename of dataset
               n, a int - indicates how may movies to find 
